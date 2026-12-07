@@ -1,0 +1,28 @@
+"""V7 günlük nesne etiketleri."""
+
+GENERAL = {
+    'person': 'İnsan', 'cell phone': 'Telefon', 'bottle': 'Şişe',
+    'cup': 'Bardak', 'book': 'Kitap', 'keyboard': 'Klavye',
+    'mouse': 'Fare', 'laptop': 'Laptop', 'remote': 'Kumanda',
+    'chair': 'Sandalye', 'backpack': 'Sırt çantası', 'clock': 'Saat',
+    'tv': 'Televizyon', 'potted plant': 'Saksı bitkisi',
+    'apple': 'Elma', 'banana': 'Muz', 'bowl': 'Kase',
+    'sports ball': 'Top', 'umbrella': 'Şemsiye', 'vase': 'Vazo',
+    'cat': 'Kedi', 'dog': 'Köpek', 'bed': 'Yatak', 'couch': 'Kanepe',
+    'dining table': 'Masa', 'teddy bear': 'Oyuncak ayı',
+    'handbag': 'Çanta', 'suitcase': 'Valiz', 'toothbrush': 'Diş fırçası',
+    'bicycle': 'Bisiklet', 'car': 'Otomobil', 'motorcycle': 'Motosiklet',
+    'airplane': 'Uçak', 'bus': 'Otobüs', 'train': 'Tren', 'truck': 'Kamyon',
+    'boat': 'Tekne', 'traffic light': 'Trafik ışığı', 'fire hydrant': 'Yangın musluğu',
+    'stop sign': 'Dur levhası', 'parking meter': 'Parkmetre', 'bench': 'Bank',
+    'bird': 'Kuş', 'horse': 'At', 'sheep': 'Koyun', 'cow': 'İnek',
+    'elephant': 'Fil', 'bear': 'Ayı', 'zebra': 'Zebra', 'giraffe': 'Zürafa',
+    'tie': 'Kravat', 'frisbee': 'Frizbi', 'skis': 'Kayak', 'snowboard': 'Snowboard',
+    'kite': 'Uçurtma', 'skateboard': 'Kaykay', 'surfboard': 'Sörf tahtası',
+    'tennis racket': 'Tenis raketi', 'wine glass': 'Kadeh', 'fork': 'Çatal',
+    'spoon': 'Kaşık', 'sandwich': 'Sandviç', 'orange': 'Portakal',
+    'broccoli': 'Brokoli', 'carrot': 'Havuç', 'hot dog': 'Sosisli sandviç',
+    'pizza': 'Pizza', 'donut': 'Donut', 'cake': 'Pasta', 'microwave': 'Mikrodalga',
+    'oven': 'Fırın', 'toaster': 'Ekmek kızartma makinesi', 'sink': 'Lavabo',
+    'refrigerator': 'Buzdolabı', 'toilet': 'Tuvalet', 'hair drier': 'Saç kurutma makinesi',
+}
