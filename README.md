@@ -72,6 +72,38 @@ These measurements represent model inference on synthetic images, not end-to-end
 - [ ] Complete installation documentation
 - [ ] Public source code release
 
+## Installation
+
+### System Requirements
+
+- Python 3.10
+- Windows 10 or Windows 11
+- USB or built-in camera
+- NVIDIA CUDA-compatible GPU (optional)
+
+### Download and Install
+
+git clone https://github.com/kralbatin/smart-vision.git
+
+cd smart-vision
+
+pip install -r requirements.txt
+
+### Model Requirements
+
+The application requires official Ultralytics YOLO11n model weights. Model placement instructions are currently under validation.
+
+### Run the Application
+
+python run_daily.py
+
+Windows users can also double-click SMART VISION.cmd.
+
+For GPU acceleration, install CUDA-compatible PyTorch from https://pytorch.org/.
+
+Installation on clean environments has not yet been verified.
+
+
 ## License
 
 GNU Affero General Public License v3.0
